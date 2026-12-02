@@ -1,0 +1,287 @@
+{
+  "dataset": "WESAD (original synchronized wrist recordings)",
+  "label_mapping": {
+    "baseline_1": 0,
+    "stress_2": 1
+  },
+  "window_seconds": 30,
+  "features": [
+    "bvp_mean_mean",
+    "bvp_mean_std",
+    "bvp_mean_min",
+    "bvp_mean_max",
+    "bvp_std_mean",
+    "bvp_std_std",
+    "bvp_std_min",
+    "bvp_std_max",
+    "eda_mean",
+    "eda_std",
+    "eda_min",
+    "eda_max",
+    "temperature_mean",
+    "temperature_std",
+    "temperature_min",
+    "temperature_max",
+    "acceleration_mean",
+    "acceleration_std",
+    "acceleration_min",
+    "acceleration_max"
+  ],
+  "seed": 42,
+  "development_subjects": [
+    "S10",
+    "S13",
+    "S15",
+    "S16",
+    "S17",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "test_subjects": [
+    "S11",
+    "S14",
+    "S2"
+  ],
+  "development_windows": 726,
+  "test_windows": 180,
+  "total_windows": 906,
+  "class_counts": {
+    "0": 580,
+    "1": 326
+  },
+  "candidate_cv": [
+    {
+      "model": "Extra Trees Balanced",
+      "cv_f1_macro_mean": 0.8329809875961869,
+      "cv_f1_macro_std": 0.07658692829954857,
+      "cv_accuracy_mean": 0.8386634084147897,
+      "cv_recall_stress": 0.898236092265943,
+      "cv_precision_stress": 0.7469872701555871,
+      "cv_f2_stress": 0.8549549058151109,
+      "selection_score": 0.8395731630618641
+    },
+    {
+      "model": "Extra Trees W3",
+      "cv_f1_macro_mean": 0.8170335095218318,
+      "cv_f1_macro_std": 0.08879786124883017,
+      "cv_accuracy_mean": 0.8193719264161252,
+      "cv_recall_stress": 0.9397331524197196,
+      "cv_precision_stress": 0.712379566439181,
+      "cv_f2_stress": 0.8739825637726799,
+      "selection_score": 0.8341182257970862
+    },
+    {
+      "model": "Extra Trees W5",
+      "cv_f1_macro_mean": 0.8099903779679472,
+      "cv_f1_macro_std": 0.10368933762127276,
+      "cv_accuracy_mean": 0.8110770445024588,
+      "cv_recall_stress": 0.9622908186341022,
+      "cv_precision_stress": 0.6979296393928072,
+      "cv_f2_stress": 0.8849970601212744,
+      "selection_score": 0.8324923826139452
+    },
+    {
+      "model": "Extra Trees T0.45",
+      "cv_f1_macro_mean": 0.8128798811931648,
+      "cv_f1_macro_std": 0.0903232652948717,
+      "cv_accuracy_mean": 0.8152510472952461,
+      "cv_recall_stress": 0.9359452736318408,
+      "cv_precision_stress": 0.707997405037806,
+      "cv_f2_stress": 0.86977579804683,
+      "selection_score": 0.8299486562492644
+    },
+    {
+      "model": "Random Forest W5",
+      "cv_f1_macro_mean": 0.8093946180175665,
+      "cv_f1_macro_std": 0.06649219459143822,
+      "cv_accuracy_mean": 0.8138850100176067,
+      "cv_recall_stress": 0.909877105947535,
+      "cv_precision_stress": 0.721756515074093,
+      "cv_f2_stress": 0.8508780432673613,
+      "selection_score": 0.8218396455925049
+    },
+    {
+      "model": "Extra Trees T0.40",
+      "cv_f1_macro_mean": 0.7920798124180661,
+      "cv_f1_macro_std": 0.10724663791246547,
+      "cv_accuracy_mean": 0.7931895452613684,
+      "cv_recall_stress": 0.9509837177747625,
+      "cv_precision_stress": 0.681820193081255,
+      "cv_f2_stress": 0.870053928713018,
+      "selection_score": 0.8154720473065518
+    },
+    {
+      "model": "Random Forest W3",
+      "cv_f1_macro_mean": 0.7915269393281139,
+      "cv_f1_macro_std": 0.05736308564666773,
+      "cv_accuracy_mean": 0.7973787262461296,
+      "cv_recall_stress": 0.8951266395296246,
+      "cv_precision_stress": 0.7099574104428472,
+      "cv_f2_stress": 0.8321498631571664,
+      "selection_score": 0.8037138164768296
+    },
+    {
+      "model": "Extra Trees T0.35",
+      "cv_f1_macro_mean": 0.7665548036871871,
+      "cv_f1_macro_std": 0.12151555576742348,
+      "cv_accuracy_mean": 0.7670147532025985,
+      "cv_recall_stress": 0.9698665762098597,
+      "cv_precision_stress": 0.6532325345792838,
+      "cv_f2_stress": 0.8708169759856151,
+      "selection_score": 0.7978334553767155
+    },
+    {
+      "model": "Random Forest",
+      "cv_f1_macro_mean": 0.7823199636855535,
+      "cv_f1_macro_std": 0.04463445448502971,
+      "cv_accuracy_mean": 0.7918766316556373,
+      "cv_recall_stress": 0.8498929358887382,
+      "cv_precision_stress": 0.716009963768116,
+      "cv_f2_stress": 0.7983187853106773,
+      "selection_score": 0.7871196101730906
+    },
+    {
+      "model": "Extra Trees T0.30",
+      "cv_f1_macro_mean": 0.7410559302221642,
+      "cv_f1_macro_std": 0.12626285268859141,
+      "cv_accuracy_mean": 0.7422363548054156,
+      "cv_recall_stress": 0.988749434644957,
+      "cv_precision_stress": 0.6223270180070466,
+      "cv_f2_stress": 0.871403421911531,
+      "selection_score": 0.7801601777289742
+    },
+    {
+      "model": "Extra Trees T0.25",
+      "cv_f1_macro_mean": 0.7193799916448793,
+      "cv_f1_macro_std": 0.14689097340305096,
+      "cv_accuracy_mean": 0.7215788355291117,
+      "cv_recall_stress": 0.9962121212121212,
+      "cv_precision_stress": 0.6062045335117783,
+      "cv_f2_stress": 0.8681940969625646,
+      "selection_score": 0.7640242232401848
+    },
+    {
+      "model": "Extra Trees T0.20",
+      "cv_f1_macro_mean": 0.6513610636099124,
+      "cv_f1_macro_std": 0.13326195381323122,
+      "cv_accuracy_mean": 0.658293364094469,
+      "cv_recall_stress": 1.0,
+      "cv_precision_stress": 0.53469671851892,
+      "cv_f2_stress": 0.8434307822466377,
+      "selection_score": 0.70898197920093
+    },
+    {
+      "model": "Logistic Regression W3",
+      "cv_f1_macro_mean": 0.6668825391056723,
+      "cv_f1_macro_std": 0.10813768311038499,
+      "cv_accuracy_mean": 0.6928313399307874,
+      "cv_recall_stress": 0.7165683003252966,
+      "cv_precision_stress": 0.6311624649859944,
+      "cv_f2_stress": 0.6607770949690869,
+      "selection_score": 0.6650509058646966
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_f1_macro_mean": 0.6764649435359665,
+      "cv_f1_macro_std": 0.10175146492160021,
+      "cv_accuracy_mean": 0.7121455892174124,
+      "cv_recall_stress": 0.6677781601172459,
+      "cv_precision_stress": 0.6807896300698262,
+      "cv_f2_stress": 0.6268187196228723,
+      "selection_score": 0.6615710763620382
+    },
+    {
+      "model": "Logistic Regression W5",
+      "cv_f1_macro_mean": 0.6163862040960888,
+      "cv_f1_macro_std": 0.0994909482118475,
+      "cv_accuracy_mean": 0.6336060348491288,
+      "cv_recall_stress": 0.7917039855356087,
+      "cv_precision_stress": 0.5366691046204392,
+      "cv_f2_stress": 0.6963857989028246,
+      "selection_score": 0.6403860825381096
+    }
+  ],
+  "selected_model": "Extra Trees Balanced",
+  "test_metrics": {
+    "accuracy": 0.8277777777777777,
+    "precision_stress": 1.0,
+    "recall_stress": 0.515625,
+    "f1_stress": 0.6804123711340206,
+    "f1_macro": 0.7812708243502803
+  },
+  "confusion_matrix_no_stress_then_stress": [
+    [
+      116,
+      0
+    ],
+    [
+      31,
+      33
+    ]
+  ],
+  "per_test_subject": [
+    {
+      "subject": "S11",
+      "windows": 61,
+      "accuracy": 0.9836065573770492,
+      "f1_macro": 0.9820429790992051
+    },
+    {
+      "subject": "S14",
+      "windows": 61,
+      "accuracy": 0.6557377049180327,
+      "f1_macro": 0.4374176548089591
+    },
+    {
+      "subject": "S2",
+      "windows": 58,
+      "accuracy": 0.8448275862068966,
+      "f1_macro": 0.8018975332068312
+    }
+  ],
+  "demo_subject": "S2",
+  "demo_rows": 180,
+  "demo_predictions": [
+    {
+      "start": 307,
+      "reference": "No Stress",
+      "prediction": "No Stress"
+    },
+    {
+      "start": 337,
+      "reference": "No Stress",
+      "prediction": "No Stress"
+    },
+    {
+      "start": 367,
+      "reference": "No Stress",
+      "prediction": "No Stress"
+    },
+    {
+      "start": 2274,
+      "reference": "Stress",
+      "prediction": "No Stress"
+    },
+    {
+      "start": 2304,
+      "reference": "Stress",
+      "prediction": "No Stress"
+    },
+    {
+      "start": 2334,
+      "reference": "Stress",
+      "prediction": "No Stress"
+    }
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}
